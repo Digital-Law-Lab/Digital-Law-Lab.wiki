@@ -1,8 +1,72 @@
 ## Install stuff
 * Install [Visual Studio Code](https://code.visualstudio.com/)
 * Install [Git](https://git-scm.com/)
+* Reboot your machine
+
+When your machine restarts...
+
+* Open a PowerShell window (Windows-X I), or type 'Powershell' at the start menu
+* Type `code`
+  * Visual Studio Code should start up
+  * Close and exit VS Code
+* Back at the PowerShell prompt type `git`
+  * you should get a screen full of git help messages
+
+If these don't happen then contact @mferrare.
+
+## Accounts and Access
+### Accounts
+* Create an account on [GitHub](https://github.com).  If you already have one, you can use that if you like
+* Ask @mferrare to add you to the Digital Law Lab developers team.
+* Ask @mferrare to send you an invite to the Docassemble server
+  * You need to specify an email address to use for logging in
+  * You will be sent a link to create a new account
+  * You should be set up as a developer (ask @mferrare to check)
+
+### Docassemble API Key
+You need to create an API key so you can send code from VS Code to Docassemble.  Once your account is created do the following:
+1. From the top-right menu in Docassemble select 'Profile'
+  > ![image](https://user-images.githubusercontent.com/582798/173053032-fc1a4a38-2267-4e78-920e-184bbe974fdf.png)
+1. From the 'Other Settings' menu select 'API Keys'
+  > ![image](https://user-images.githubusercontent.com/582798/173053124-9a5bb472-a9fd-452b-8218-e30bd4deb17d.png)
+1. Click on 'Add a New API Key'
+1. Give your new key a name (it can be anything but don't forget it!) and set the key to have no authentication
+  > ![image](https://user-images.githubusercontent.com/582798/173053309-09b465d2-c3d5-4519-a735-da460cfc717b.png)
+1. Click 'Create'
+1. Copy the key.  You're going to need it!  You might want to paste the key somewhere so you don't lose it. You'll need it for your secrets file.
+  > ![image](https://user-images.githubusercontent.com/582798/173053514-888b08bf-44e6-4a8b-afc3-62460ee884f8.png)
+
+#### Create a secrets.json file.
+You need to store your API key so other scripts can access it.  We'll store it in a file called `secrets.json` in your `Software` directory.
+```
+> cd $home\Software
+> code secrets.json
+```
+Paste this into your new `secrets.json` file and then save it
+```json
+{
+  "dll_api_key" : {
+    "api_key"  : "YourAPIKeyGoesHere",
+    "api_root" : "https://llaw3301.achelp.net/api"
+  }
+}
+```
+* Make sure you get the spacing, commas, colons and quotes correct otherwise we won't be able to process your secret properly.
+* You can call your secret anything you like.  I've used `dll_api_key` in this document as an example. You can use that name too if you like!
 
 ## Configure Stuff
+### GitHub
+GitHub needs to know who you are.  It needs the email you signed up to GitHub with and your full name.  Use the following two commands (I've used my name as an example)
+```
+git config --global user.name Mark Ferraretto
+git config --global user.email mark@ferraretto.com
+```
+### Python
+We need to install the `requests` module into Python.  Do this at the PowerShell command prompt
+```
+> py -m pip install requests
+```
+
 ### PowerShell
 We suggest you create a directory where you will store all your repositories.  eg: create a directory called `Software` in your home directory.  You can do this from the PowerShell command line:
 ```powershell
