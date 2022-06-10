@@ -26,15 +26,15 @@ If these don't happen then contact @mferrare.
 ### Docassemble API Key
 You need to create an API key so you can send code from VS Code to Docassemble.  Once your account is created do the following:
 1. From the top-right menu in Docassemble select 'Profile'
-  > ![image](https://user-images.githubusercontent.com/582798/173053032-fc1a4a38-2267-4e78-920e-184bbe974fdf.png)
+  > <img src="https://user-images.githubusercontent.com/582798/173053032-fc1a4a38-2267-4e78-920e-184bbe974fdf.png" width="300px">
 1. From the 'Other Settings' menu select 'API Keys'
-  > ![image](https://user-images.githubusercontent.com/582798/173053124-9a5bb472-a9fd-452b-8218-e30bd4deb17d.png)
+  > <img src="https://user-images.githubusercontent.com/582798/173053124-9a5bb472-a9fd-452b-8218-e30bd4deb17d.png" width="500px">
 1. Click on 'Add a New API Key'
 1. Give your new key a name (it can be anything but don't forget it!) and set the key to have no authentication
-  > ![image](https://user-images.githubusercontent.com/582798/173053309-09b465d2-c3d5-4519-a735-da460cfc717b.png)
+  > <img src="https://user-images.githubusercontent.com/582798/173053309-09b465d2-c3d5-4519-a735-da460cfc717b.png" width="500px">
 1. Click 'Create'
 1. Copy the key.  You're going to need it!  You might want to paste the key somewhere so you don't lose it. You'll need it for your secrets file.
-  > ![image](https://user-images.githubusercontent.com/582798/173053514-888b08bf-44e6-4a8b-afc3-62460ee884f8.png)
+  > <img src="https://user-images.githubusercontent.com/582798/173053514-888b08bf-44e6-4a8b-afc3-62460ee884f8.png" width="500px">
 
 #### Create a secrets.json file.
 You need to store your API key so other scripts can access it.  We'll store it in a file called `secrets.json` in your `Software` directory.
