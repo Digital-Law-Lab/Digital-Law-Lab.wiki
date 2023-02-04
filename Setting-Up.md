@@ -138,7 +138,7 @@ function pushPackageName {
 
   $DAPackage = "PackageName"
   $Repo = "$Software\docassemble-$DAPackage"
-  py.exe $PlaygroundManager --secrets $Secrets --secret $MySecret --push --project $DAPackage --package $Repo
+  py.exe $PlaygroundManager --secrets_file $Secrets --secret $MySecret --push --project $DAPackage --package $Repo
 }
 ```
 Save and exit. 
