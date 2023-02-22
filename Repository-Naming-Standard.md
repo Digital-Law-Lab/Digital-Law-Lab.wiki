@@ -11,7 +11,7 @@ where:
 - `descr` is a short description of the repo.  Separate words with `-` characters.
 
 Example.
-`docassemble-CLCSA-00-service-directory` - this repo is for a CLCSA service directory app and is the first app we have been asked to work on for CLCSA
+`docassemble-CLCSA-01-service-directory` - this repo is for a CLCSA service directory app and is the first app we have been asked to work on for CLCSA
 
 ### Code repositories but not Docassemble
 `AAAA-NN-descr`
