@@ -18,6 +18,8 @@ Steps:
 If the repository mirrored is a LLAW3301 student project it will contain a number of branches that we no longer need.  Delete all branches except for `main`/`master`.
 
 ### Create working branch structure
+This should be done in accordance with the [[Code Branching Policy]]
+
 1. Create a `next` branch from `main`/`master`
 1. Create `next_AAAA` branches for each team member from `next`
     > where `AAAA` is the GitHub username of each team member
