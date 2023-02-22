@@ -21,3 +21,12 @@ If the repository mirrored is a LLAW3301 student project it will contain a numbe
 1. Create a `next` branch from `main`/`master`
 1. Create `next_AAAA` branches for each team member from `next`
     > where `AAAA` is the GitHub username of each team member
+
+### Create Slack channel
+On [our Slack](https://digital-law-lab.slack.com) create a new channel for this repository.
+
+Channel naming convention:
+
+1. Use the same name as the repo but omit the `docassemble-` portion for docassemble packages
+    > eg: the channel for the `docassemble-CLCSA-01-serivce-directory` is called `clcsa-01-service-directory`
+2. Note the Slack requires channel names to be in lower case.
