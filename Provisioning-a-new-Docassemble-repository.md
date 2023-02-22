@@ -22,6 +22,20 @@ If the repository mirrored is a LLAW3301 student project it will contain a numbe
 1. Create `next_AAAA` branches for each team member from `next`
     > where `AAAA` is the GitHub username of each team member
 
+### Grant access to the repo
+Grant write access to `Digital-Law-Lab/docassemble-developers` group eg:
+
+![image](https://user-images.githubusercontent.com/582798/220541238-98cf77da-8c08-451e-bd0c-57f7c0bf7f3d.png)
+
+
+### Protect `main` and `next` branches
+Only @mferrare should be able to merge changes into `main` and `next`.  Set up protection on the branch so these two boxes are checked:
+
+![image](https://user-images.githubusercontent.com/582798/220541051-8e9d1286-44d1-4287-8a27-b3102cbd55ef.png)
+
+**Note:** although the policy requires approval it does not restrict approvals only to @mferrare.  However, only @mferrare should approve PRs into `main` and `next`.
+
+
 ### Create Slack channel
 On [our Slack](https://digital-law-lab.slack.com) create a new channel for this repository.
 
