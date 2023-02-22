@@ -7,7 +7,7 @@ where:
 - `AAAA` is the short name or abbreviation of an organisation (eg: CLCSA for Community Legal Centres SA or 'UC' for Uniting Communities)
   - A unique abbreviation should always be chosen
   - use 'DLL' for Digital Law Lab repositories
-- `NN` is a two-digit number starting from 00
+- `NN` is a two-digit number starting from 01
 - `descr` is a short description of the repo.  Separate words with `-` characters.
 
 Example.
@@ -25,7 +25,7 @@ the conventions are the same as above
 where:
 
 - `uuuuu` is the GitHub username of the user creating the repository
-- `NN` is a number starting from 00
+- `NN` is a number starting from 01 (as above)
 - descr is a description (as above)
 
 ### Other Repositories
