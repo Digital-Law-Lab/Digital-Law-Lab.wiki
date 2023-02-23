@@ -17,6 +17,14 @@ Steps:
 ### Clean out branches
 If the repository mirrored is a LLAW3301 student project it will contain a number of branches that we no longer need.  Delete all branches except for `main`/`master`.
 
+### Update the Package Info
+- Rename `docassemble/*old_package_name*` to `docassemble/*new_package_name*
+- Edit `setup.py` and replace all occurences of `*old_package_name*` with `*new_package_name*`
+- commit changes to `master`
+- check out into Docassemble playground and confirm package still runs
+
+**Note:** In the example we've used in this document `old_package_name` would be `LLAW33012020S2P06` and `new_package_name` would be `clcsa-01-service-directory`.
+
 ### Create working branch structure
 This should be done in accordance with the [[Code Branches Policy]]
 
