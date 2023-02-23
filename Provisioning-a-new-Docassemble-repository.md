@@ -22,6 +22,7 @@ If the repository mirrored is a LLAW3301 student project it will contain a numbe
 - check out `next` and make these changes:
   - Rename `docassemble/old_package_name` to `docassemble/new_package_name`
   - Edit `setup.py` and replace all occurences of `old_package_name` with `new_package_name`
+  - find the .yml file that is used to run the app and rename it to `main.yml`
 - commit changes to `next` and push
 - check out into Docassemble playground and confirm package still runs
 
