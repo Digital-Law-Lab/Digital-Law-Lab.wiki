@@ -22,6 +22,7 @@ If these don't happen then contact @mferrare.
   * You need to specify an email address to use for logging in
   * You will be sent a link to create a new account
   * You should be set up as a developer (ask @mferrare to check)
+* Send your gmail address to @mferrare so you can get access to the Digital Law Lab Google Drive
 
 ### Docassemble API Key
 You need to create an API key so you can send code from VS Code to Docassemble.  Once your account is created do the following:
