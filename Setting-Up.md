@@ -16,13 +16,22 @@ If these don't happen then contact @mferrare.
 
 ## Accounts and Access
 ### Accounts
-* Create an account on [GitHub](https://github.com).  If you already have one, you can use that if you like
+Firstly, we're Google-centric 👎 but that's how it is.  We get more free stuff through Google (such as Drive and API to authenticate) than with other providers (eg: Microsoft).  So, you should use a gmail email address when asked to do so (eg: for GitHub and Docassemble etc)
+
+### GitHub
+* Create an account on [GitHub](https://github.com).  If you already have one, you can use that if you like (notwithstanding my comment on Google accounts above)
+### Docassemble
+* Click on the 'Sign in with Google' button.  This will create a new Docassemble account for you with you gmail address.
+  * Do this on both the [development](https://dev.dll.org.au/da/) and [production](https://app.dll.org.au/da/) servers.
 * Ask @mferrare to add you to the Digital Law Lab developers team.
-* Ask @mferrare to send you an invite to the Docassemble server
-  * You need to specify an email address to use for logging in
-  * You will be sent a link to create a new account
-  * You should be set up as a developer (ask @mferrare to check)
-* Send your gmail address to @mferrare so you can get access to the Digital Law Lab Google Drive
+
+You should be good to go!
+
+### Google Drive
+* Send your gmail address to @mferrare so you can get access to the [Digital Law Lab Google Drive](https://drive.google.com/drive/folders/1fK41cjHrIeqfOmdmi-0lF3dOtZAjgYf9)
+
+### Slack
+* Ask @mferrare to be invited to the [Digital Law Lab Slack](https://digital-law-lab.slack.com)
 
 ### Docassemble API Key
 You need to create an API key so you can send code from VS Code to Docassemble.  Once your account is created do the following:
