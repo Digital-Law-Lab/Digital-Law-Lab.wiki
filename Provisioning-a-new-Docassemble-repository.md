@@ -44,6 +44,9 @@ Grant write access to `Digital-Law-Lab/docassemble-developers` group eg:
 
 
 ### Protect `main` and `next` branches
+
+**Note:** It looks like protection is behind a paywall.  We may need to drop this.
+
 Only @mferrare should be able to merge changes into `main` and `next`.  Set up protection on the branch so these two boxes are checked:
 
 ![image](https://user-images.githubusercontent.com/582798/220541051-8e9d1286-44d1-4287-8a27-b3102cbd55ef.png)
