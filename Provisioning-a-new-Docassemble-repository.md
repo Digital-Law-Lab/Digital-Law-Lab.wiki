@@ -2,6 +2,8 @@
 Use this procedure when 'copying' a repository of existing code from another repository into the Digital Law Lab so we can work on it.
 
 ### Clone and Mirror the Repository
+**TODO:** instructions on creating a package from scratch
+
 Where we work on existing code (eg: code from LLAW3301 repo) we do not create a fork.  Instead we should mirror the repository into our Organisation.
 
 Steps:
