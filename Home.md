@@ -1,3 +1,9 @@
+# This wiki is deprecated
+Don't use it.  Instead, go to our [Policies and Procedures](https://digital-law-lab.github.io/Digital-Law-Lab/) site.
+
+This wiki will be deleted one day...
+<hr>
+
 This is the home page for this wiki and I can't change that :-(
 
 In the meantime, the good stuff is on the Sidebar to the left
